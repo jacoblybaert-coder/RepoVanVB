@@ -1,0 +1,15 @@
+C:\Users\jacob.lybaert\source\repos\KaartSpel\KaartSpel\bin\Debug\net10.0\KaartSpel.exe
+C:\Users\jacob.lybaert\source\repos\KaartSpel\KaartSpel\bin\Debug\net10.0\KaartSpel.deps.json
+C:\Users\jacob.lybaert\source\repos\KaartSpel\KaartSpel\bin\Debug\net10.0\KaartSpel.runtimeconfig.json
+C:\Users\jacob.lybaert\source\repos\KaartSpel\KaartSpel\bin\Debug\net10.0\KaartSpel.dll
+C:\Users\jacob.lybaert\source\repos\KaartSpel\KaartSpel\bin\Debug\net10.0\KaartSpel.pdb
+C:\Users\jacob.lybaert\source\repos\KaartSpel\KaartSpel\obj\Debug\net10.0\KaartSpel.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jacob.lybaert\source\repos\KaartSpel\KaartSpel\obj\Debug\net10.0\KaartSpel.AssemblyInfoInputs.cache
+C:\Users\jacob.lybaert\source\repos\KaartSpel\KaartSpel\obj\Debug\net10.0\KaartSpel.AssemblyInfo.vb
+C:\Users\jacob.lybaert\source\repos\KaartSpel\KaartSpel\obj\Debug\net10.0\KaartSpel.vbproj.CoreCompileInputs.cache
+C:\Users\jacob.lybaert\source\repos\KaartSpel\KaartSpel\obj\Debug\net10.0\KaartSpel.dll
+C:\Users\jacob.lybaert\source\repos\KaartSpel\KaartSpel\obj\Debug\net10.0\refint\KaartSpel.dll
+C:\Users\jacob.lybaert\source\repos\KaartSpel\KaartSpel\obj\Debug\net10.0\KaartSpel.pdb
+C:\Users\jacob.lybaert\source\repos\KaartSpel\KaartSpel\obj\Debug\net10.0\KaartSpel.genruntimeconfig.cache
+C:\Users\jacob.lybaert\source\repos\KaartSpel\KaartSpel\obj\Debug\net10.0\ref\KaartSpel.dll
+C:\Users\jacob.lybaert\source\repos\KaartSpel\KaartSpel\obj\Debug\net10.0\KaartSpel.vbproj.Up2Date

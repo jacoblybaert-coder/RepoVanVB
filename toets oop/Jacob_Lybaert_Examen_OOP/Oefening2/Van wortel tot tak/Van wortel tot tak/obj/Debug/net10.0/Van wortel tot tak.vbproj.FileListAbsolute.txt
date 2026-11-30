@@ -1,0 +1,15 @@
+C:\Users\jacob.lybaert\source\repos\Van wortel tot tak\Van wortel tot tak\obj\Debug\net10.0\Van wortel tot tak.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jacob.lybaert\source\repos\Van wortel tot tak\Van wortel tot tak\obj\Debug\net10.0\Van wortel tot tak.AssemblyInfoInputs.cache
+C:\Users\jacob.lybaert\source\repos\Van wortel tot tak\Van wortel tot tak\obj\Debug\net10.0\Van wortel tot tak.AssemblyInfo.vb
+C:\Users\jacob.lybaert\source\repos\Van wortel tot tak\Van wortel tot tak\obj\Debug\net10.0\Van wortel tot tak.vbproj.CoreCompileInputs.cache
+C:\Users\jacob.lybaert\source\repos\Van wortel tot tak\Van wortel tot tak\bin\Debug\net10.0\Van wortel tot tak.exe
+C:\Users\jacob.lybaert\source\repos\Van wortel tot tak\Van wortel tot tak\bin\Debug\net10.0\Van wortel tot tak.deps.json
+C:\Users\jacob.lybaert\source\repos\Van wortel tot tak\Van wortel tot tak\bin\Debug\net10.0\Van wortel tot tak.runtimeconfig.json
+C:\Users\jacob.lybaert\source\repos\Van wortel tot tak\Van wortel tot tak\bin\Debug\net10.0\Van wortel tot tak.dll
+C:\Users\jacob.lybaert\source\repos\Van wortel tot tak\Van wortel tot tak\bin\Debug\net10.0\Van wortel tot tak.pdb
+C:\Users\jacob.lybaert\source\repos\Van wortel tot tak\Van wortel tot tak\obj\Debug\net10.0\Van wortel tot tak.dll
+C:\Users\jacob.lybaert\source\repos\Van wortel tot tak\Van wortel tot tak\obj\Debug\net10.0\refint\Van wortel tot tak.dll
+C:\Users\jacob.lybaert\source\repos\Van wortel tot tak\Van wortel tot tak\obj\Debug\net10.0\Van wortel tot tak.pdb
+C:\Users\jacob.lybaert\source\repos\Van wortel tot tak\Van wortel tot tak\obj\Debug\net10.0\Van wortel tot tak.genruntimeconfig.cache
+C:\Users\jacob.lybaert\source\repos\Van wortel tot tak\Van wortel tot tak\obj\Debug\net10.0\ref\Van wortel tot tak.dll
+C:\Users\jacob.lybaert\source\repos\Van wortel tot tak\Van wortel tot tak\obj\Debug\net10.0\Van wort.BB898417.Up2Date
